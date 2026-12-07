@@ -5,3 +5,4 @@ opus_ted2020,open_corpus,TED2020 (OPUS),https://opus.nlpl.eu/TED2020.php,CC BY-N
 opus_qed,open_corpus,QED (OPUS),https://opus.nlpl.eu/QED.php,CC BY 4.0,yes,2026-11-13,v2.0a
 wiktionary_de,open_corpus,German Wiktionary,https://kaikki.org/dewiktionary/,CC BY-SA 3.0,yes,2026-11-13,extracted via Wiktextract
 wiktionary_ru,open_corpus,Russian Wiktionary,https://kaikki.org/dictionary/Russian/,CC BY-SA 3.0,yes,2026-11-13,extracted via Wiktextract
+opus_news_commentary,open_corpus,News-Commentary (OPUS),https://opus.nlpl.eu/News-Commentary.php,CC BY-NC-SA 4.0,yes,2026-12-08,v16
