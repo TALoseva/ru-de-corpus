@@ -1,8 +1,8 @@
-source_id,source_type,name,url,license,redistributable,retrieval_date,notes
-opus_tatoeba,open_corpus,Tatoeba (OPUS),https://opus.nlpl.eu/Tatoeba.php,CC BY 2.0 FR,yes,2026-11-13,v2023-04-12
-opus_wikimatrix,open_corpus,WikiMatrix (OPUS),https://opus.nlpl.eu/WikiMatrix.php,CC BY-SA 4.0,yes,2026-11-13,v1
-opus_ted2020,open_corpus,TED2020 (OPUS),https://opus.nlpl.eu/TED2020.php,CC BY-NC-ND 4.0,yes,2026-11-13,v1
-opus_qed,open_corpus,QED (OPUS),https://opus.nlpl.eu/QED.php,CC BY 4.0,yes,2026-11-13,v2.0a
-wiktionary_de,open_corpus,German Wiktionary,https://kaikki.org/dewiktionary/,CC BY-SA 3.0,yes,2026-11-13,extracted via Wiktextract
-wiktionary_ru,open_corpus,Russian Wiktionary,https://kaikki.org/dictionary/Russian/,CC BY-SA 3.0,yes,2026-11-13,extracted via Wiktextract
-opus_news_commentary,open_corpus,News-Commentary (OPUS),https://opus.nlpl.eu/News-Commentary.php,CC BY-NC-SA 4.0,yes,2026-12-08,v16
+source_id,source_type,name,url,license,redistributable,retrieval_date,include,default_domain,default_genre,notes
+opus_tatoeba,open_corpus,Tatoeba (OPUS),https://opus.nlpl.eu/Tatoeba.php,CC BY 2.0 FR,yes,2026-11-13,yes,general,short_sentences,v2023-04-12. Лицензия указана автором проекта: сверить с README архива.
+opus_wikimatrix,open_corpus,WikiMatrix (OPUS),https://opus.nlpl.eu/WikiMatrix.php,CC BY-SA 4.0,yes,2026-11-13,yes,encyclopedic,wikipedia,v1. Производные данные нужно распространять на условиях CC BY-SA.
+opus_ted2020,open_corpus,TED2020 (OPUS),https://opus.nlpl.eu/TED2020.php,CC BY-NC-ND 4.0,no,2026-11-13,yes,science_culture,talks,v1. ND запрещает распространять изменённые версии (мы фильтруем и выравниваем)  NC запрещает коммерческое использование: использовать только в экспериментах и НЕ включать в публичную часть.
+opus_qed,open_corpus,QED (OPUS),https://opus.nlpl.eu/QED.php,CC BY 4.0,yes,2026-11-13,yes,education,lectures,v2.0a. Лицензия указана автором проекта: сверить с README архива (возможны ограничения NC/ND).
+opus_news_commentary,open_corpus,News-Commentary (OPUS),https://opus.nlpl.eu/News-Commentary.php,CC BY-NC-SA 4.0,unclear,2026-12-08,yes,politics_economics,news_commentary,v16. NC: только некоммерческое использование; SA: производные на тех же условиях. Публикация — только после проверки условий. Это публицистика  а не официальные новости.
+wiktionary_de,dictionary,German Wiktionary (kaikki.org dewiktionary),https://kaikki.org/dewiktionary/,CC BY-SA (версию лицензии сверить на странице kaikki.org),yes,2026-11-13,yes,general,lexicon,Файл raw-wiktextract-data.jsonl.gz; берутся статьи lang_code=de с переводами на русский. Wiktextract: Ylonen 2022.
+wiktionary_ru,dictionary,Russian Wiktionary (kaikki.org ru-extract),https://kaikki.org/ruwiktionary/,CC BY-SA (версию лицензии сверить на странице kaikki.org),yes,2026-11-13,yes,general,lexicon,Файл ru-extract.jsonl.gz (РУССКОЕ издание Викисловаря; раньше в реестре стояла ссылка на английское издание /dictionary/Russian/). Берутся статьи lang_code=ru с переводами на немецкий.

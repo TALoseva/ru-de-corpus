@@ -1,0 +1,11 @@
+# ядро
+tqdm
+chardet
+beautifulsoup4
+lxml
+ebooklib
+# выравнивание литературы и оценка пар (Colab с GPU)
+bertalign
+sentence-transformers
+# тесты
+pytest

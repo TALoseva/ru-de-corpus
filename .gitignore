@@ -1,4 +1,14 @@
-data/raw/
+﻿data/raw/
+data/processed/
 data/interim/
 data/splits/
+data/splits_old/
+data/handover/
+data/master.jsonl
+data/validation/*.csv
+!data/validation/report.md
+models/
+*.zip
+backup_*/
 .venv/
+__pycache__/
