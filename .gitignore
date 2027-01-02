@@ -1,14 +1,17 @@
-﻿data/raw/
-data/processed/
+﻿# Сырые данные (большие, не нужны в репо)
+data/raw/
 data/interim/
-data/splits/
+data/processed/
 data/splits_old/
-data/handover/
-data/master.jsonl
-data/validation/*.csv
-!data/validation/report.md
+
+# Модели и временные файлы
 models/
 *.zip
 backup_*/
 .venv/
 __pycache__/
+*.pyc
+
+# Размеченные выборки (персональные данные разметки)
+data/validation/sample_*.csv
+data/validation/*_labeled.csv
